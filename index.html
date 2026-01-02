@@ -1,0 +1,2025 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard | Hyper - Responsive Bootstrap 5 Admin Dashboard</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/jsvectormap/dist/css/jsvectormap.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+      integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="side-nav-mask"></div>
+    <div class="wrapper">
+      <!-- Top Nav start -->
+      <div class="top-nav">
+        <div class="container-fluid top-nav-container">
+          <div class="hamburger-search top-nav-left">
+            <div class="mobile-logo"><img class="logo-big" src="./images/logo-sm.png" alt="logo" /></div>
+            <div class="menu-icon"><i class="ri-menu-line hamburger"></i></div>
+            <div class="search-input">
+              <form action="#">
+                <i class="ri-search-line search-icon"></i>
+                <input type="text" placeholder="Search..." />
+                <button class="search">Search</button>
+              </form>
+            </div>
+          </div>
+          <div class="top-nav-right">
+            <i class="ri-search-line search-small"></i>
+            <div class="country">
+              <div class="english-country">
+                <div class="flag"><img src="./images/us.jpg" alt="" /></div>
+                <span class="small-display-none"><span class="eng-text">English</span> <i class="ri-arrow-down-s-line"></i></span>
+              </div>
+              <div class="more-country">
+                <div class="first-country">
+                  <div class="flag">
+                    <img src="./images/germany.jpg" alt="" />
+                  </div>
+                  <span>German</span>
+                </div>
+                <div class="first-country">
+                  <div class="flag">
+                    <img src="./images/italy.jpg" alt="" />
+                  </div>
+                  <span>Italian </span>
+                </div>
+                <div class="first-country">
+                  <div class="flag">
+                    <img src="./images/spain.jpg" alt="" />
+                  </div>
+                  <span>Spanish </span>
+                </div>
+                <div class="first-country">
+                  <div class="flag">
+                    <img src="./images/russia.jpg" alt="" />
+                  </div>
+                  <span>Russian </span>
+                </div>
+              </div>
+            </div>
+            <div class="top-nav-icons">
+              <i class="ri-notification-line bell"> <span></span></i>
+              <div class="apps small-display-none">
+                <i class="ri-apps-2-line apps-icon"></i>
+                <div class="apps-dropdown">
+                  <div class="apps-dropdown-box">
+                    <div class="row">
+                      <div class="col">
+                        <img src="./images/slack.png" alt="" />
+                        <span>Slack</span>
+                      </div>
+                      <div class="col">
+                        <img src="./images/github.png" alt="" />
+                        <span>GitHub</span>
+                      </div>
+                      <div class="col">
+                        <img src="./images/dribbble.png" alt="" />
+                        <span>Dribbble</span>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <div class="col">
+                        <img src="./images/bitbucket.png" alt="" />
+                        <span>Bitbucket</span>
+                      </div>
+                      <div class="col">
+                        <img src="./images/dropbox.png" alt="" />
+                        <span>Dropbox</span>
+                      </div>
+                      <div class="col">
+                        <img src="./images/g-suite.png" alt="" />
+                        <span>G Suite</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <i class="ri-settings-3-line small-display-none"></i>
+              <i class="ri-moon-line small-display-none"></i>
+              <i class="ri-fullscreen-line small-display-none"></i>
+            </div>
+            <div class="profile-card">
+              <div class="profile-img">
+                <img src="./images/avatar-1.jpg" alt="" />
+              </div>
+              <div class="avtar-name">
+                <h5>Dominic Keller</h5>
+                <h6>Founder</h6>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Top Nav End -->
+
+      <!-- Side Nav Start -->
+      <div class="side-nav desktop-side-nav" id="desk-nav">
+        <div class="side-nav-heading">
+          <div class="side-nav-logo">
+            <img class="logo-big" src="./images/logo.png" alt="" />
+            <img class="logo-sm" src="./images/logo-sm.png" alt="" />
+          </div>
+          <div class="side-nav-cross-icon">
+            <i class="ri-close-line cross"></i>
+          </div>
+        </div>
+        <div class="side-nav-list">
+          <div class="side-nav-list-1">
+            <h5>NAVIGATION</h5>
+            <div class="accordion" id="accordionExample">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseOne"
+                    aria-expanded="true"
+                    aria-controls="collapseOne"
+                  >
+                    <div class="list-name">
+                      <i class="ri-home-2-line side-icons-bg"></i>
+                      <span>Dashboards</span>
+                    </div>
+                    <span class="badge text-bg-success">5</span>
+                  </button>
+                </h2>
+                <div
+                  id="collapseOne"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Analytics</li>
+                      <li>Ecommerce</li>
+                      <li>Projects</li>
+                      <li>CRM</li>
+                      <li>E-Wallet</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <h5 h5>APPS</h5>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseTwo"
+                    aria-expanded="true"
+                    aria-controls="collapseTwo"
+                  >
+                    <div class="list-name list-name2">
+                      <i class="ri-calendar-line side-icons-bg"></i>
+                      <span>Calender</span>
+                    </div>
+                  </button>
+                </h2>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseTwo"
+                    aria-expanded="true"
+                    aria-controls="collapseTwo"
+                  >
+                    <div class="list-name list-name2">
+                      <i class="ri-question-answer-line side-icons-bg"></i>
+                      <span>Chat</span>
+                    </div>
+                  </button>
+                </h2>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsecrm"
+                    aria-expanded="true"
+                    aria-controls="collapsecrm"
+                  >
+                    <div class="list-name">
+                      <i class="ri-speed-up-line side-icons-bg"></i>
+                      <span>CRM</span>
+                    </div>
+                    <span class="badge text-bg-danger">New</span>
+                  </button>
+                </h2>
+                <div
+                  id="collapsecrm"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Projects</li>
+                      <li>Order List</li>
+                      <li>Clients</li>
+                      <li>Management</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseeco"
+                    aria-expanded="true"
+                    aria-controls="collapseeco"
+                  >
+                    <div class="list-name">
+                      <i class="ri-store-2-line side-icons-bg"></i>
+                      <span>Ecommerce</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button>
+                </h2>
+                <div
+                  id="collapseeco"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Products</li>
+                      <li>Products Details</li>
+                      <li>Orders</li>
+                      <li>Order Details</li>
+                      <li>Customers</li>
+                      <li>Shopping Cart</li>
+                      <li>Checkout</li>
+                      <li>Sellers</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsemail"
+                    aria-expanded="true"
+                    aria-controls="collapsemail"
+                  >
+                    <div class="list-name">
+                      <i class="ri-mail-line side-icons-bg"></i>
+                      <span>Email</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button>
+                </h2>
+                <div
+                  id="collapsemail"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Inbox</li>
+                      <li>Read Email</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsepro"
+                    aria-expanded="true"
+                    aria-controls="collapsepro"
+                  >
+                    <div class="list-name">
+                      <i class="ri-briefcase-4-line side-icons-bg"></i>
+                      <span>Projects</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button>
+                </h2>
+                <div
+                  id="collapsepro"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>List</li>
+                      <li>Details</li>
+                      <li
+                        class="d-flex align-items-center justify-content-between"
+                      >
+                        Gantt <span class="badge text-bg-light mx-4">New</span>
+                      </li>
+                      <li>Create Project</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapse"
+                    aria-expanded="true"
+                    aria-controls="collapse"
+                  >
+                    <div class="list-name">
+                      <i class="ri-rss-line side-icons-bg"></i>
+                      <span>Social Feed</span>
+                    </div>
+                  </button>
+                </h2>
+              </div>
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsetask"
+                    aria-expanded="true"
+                    aria-controls="collapsetask"
+                  >
+                    <div class="list-name">
+                      <i class="ri-clipboard-line side-icons-bg"></i>
+                      <span>Tasks</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button>
+                </h2>
+                <div
+                  id="collapsetask"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>List</li>
+                      <li>Details</li>
+                      <li>Kanban Board</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsefile"
+                    aria-expanded="true"
+                    aria-controls="collapsefile"
+                  >
+                    <div class="list-name">
+                      <i class="ri-folder-add-line side-icons-bg"></i>
+                      <span>Flie Manager</span>
+                    </div>
+                  </button>
+                </h2>
+                <div
+                  id="collapsefile"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Analytics</li>
+                      <li>Ecommerce</li>
+                      <li>Projects</li>
+                      <li>CRM</li>
+                      <li>E-Wallet</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <h5>CUSTOM</h5>
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsepage"
+                    aria-expanded="true"
+                    aria-controls="collapsepage"
+                  >
+                    <div class="list-name">
+                      <i class="ri-pages-line side-icons-bg"></i>
+                      <span>Pages</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button>
+                </h2>
+                <div
+                  id="collapsepage"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Profile</li>
+                      <li>Profile 2</li>
+                      <li>Invoice</li>
+                      <li>FAQ</li>
+                      <li>Pricing</li>
+                      <li>Maintenance</li>
+                      <li>Authentication</li>
+                      <li>Error</li>
+                      <li>Starter Page</li>
+                      <li>With Preloader</li>
+                      <li>Timeline</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseland"
+                    aria-expanded="true"
+                    aria-controls="collapseland"
+                  >
+                    <div class="list-name">
+                      <i class="ri-global-line side-icons-bg"></i>
+                      <span>Landing</span>
+                    </div>
+
+                    <span class="badge text-bg-secondary">New</span>
+                  </button>
+                </h2>
+              </div>
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapselay"
+                    aria-expanded="true"
+                    aria-controls="collapselay"
+                  >
+                    <div class="list-name">
+                      <i class="ri-layout-top-2-line side-icons-bg"></i>
+                      <span>Layouts</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button>
+                </h2>
+                <div
+                  id="collapselay"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Horizontal</li>
+                      <li>Detached</li>
+                      <li>Full View</li>
+                      <li>Fullscreen View</li>
+                      <li>Hover Menu</li>
+                      <li>Compact</li>
+                      <li>Icon View</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <h5>COMPONENTS</h5>
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsebase"
+                    aria-expanded="true"
+                    aria-controls="collapsebase"
+                  >
+                    <div class="list-name">
+                      <i class="ri-box-3-line side-icons-bg"></i>
+                      <span>Base UI</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button>
+                </h2>
+                <div
+                  id="collapsebase"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Accordions & Collapse</li>
+                      <li>Alerts</li>
+                      <li>Avatars</li>
+                      <li>Badges</li>
+                      <li>Breadcrumb</li>
+                      <li>Buttons</li>
+                      <li>Cards</li>
+                      <li>Carousel</li>
+                      <li>Dropdowns</li>
+                      <li>Embed Video</li>
+                      <li>Grid</li>
+                      <li>List Group</li>
+                      <li>Modals</li>
+                      <li>Notification</li>
+                      <li>offcanvas</li>
+                      <li>Placeholders</li>
+                      <li>Pagination</li>
+                      <li>Popovers</li>
+                      <li>Progress</li>
+                      <li>Ribbons</li>
+                      <li>Spinners</li>
+                      <li>Tabs</li>
+                      <li>Tooltips</li>
+                      <li>Links</li>
+                      <li>Typography</li>
+                      <li>Utilities</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseextend"
+                    aria-expanded="true"
+                    aria-controls="collapseextend"
+                  >
+                    <div class="list-name">
+                      <i class="ri-clipboard-line side-icons-bg"></i>
+                      <span>Extended UI</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button>
+                </h2>
+                <div
+                  id="collapseextend"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Dragula</li>
+                      <li>Range Slider</li>
+                      <li>Ratings</li>
+                      <li>Scrollbar</li>
+                      <li>Scrollspy</li>
+                      <li>Treeview</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsewidge"
+                    aria-expanded="true"
+                    aria-controls="collapsewidge"
+                  >
+                    <div class="list-name">
+                      <i class="ri-stack-line side-icons-bg"></i>
+                      <span>Widgets</span>
+                    </div>
+                  </button>
+                </h2>
+              </div>
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseicon"
+                    aria-expanded="true"
+                    aria-controls="collapseicon"
+                  >
+                    <div class="list-name">
+                      <i class="ri-steering-2-line side-icons-bg"></i>
+                      <span>Icons</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button>
+                </h2>
+                <div
+                  id="collapseicon"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Remix Icons</li>
+                      <li>Material Design</li>
+                      <li>Unicons</li>
+                      <li>Lucide</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsechart"
+                    aria-expanded="true"
+                    aria-controls="collapsechart"
+                  >
+                    <div class="list-name">
+                      <i class="ri-bar-chart-2-line side-icons-bg"></i>
+                      <span>Charts</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button>
+                </h2>
+                <div
+                  id="collapsechart"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Apex Charts</li>
+                      <li>ChartJS</li>
+                      <li>Sparklines</li>
+                      <li>Bitecharts</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseform"
+                    aria-expanded="true"
+                    aria-controls="collapseform"
+                  >
+                    <div class="list-name">
+                      <i class="ri-terminal-window-line side-icons-bg"></i>
+                      <span>Forms</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button>
+                </h2>
+                <div
+                  id="collapseform"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Basic Elements</li>
+                      <li>Form Advanced</li>
+                      <li>Validation</li>
+                      <li>Wizard</li>
+                      <li>Flie uploads</li>
+                      <li>Editors</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsetable"
+                    aria-expanded="true"
+                    aria-controls="collapsetable"
+                  >
+                    <div class="list-name">
+                      <i class="ri-grid-line side-icons-bg"></i>
+                      <span>Tables</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button>
+                </h2>
+                <div
+                  id="collapsetable"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Basic Tables</li>
+                      <li>Data Tables</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsemap"
+                    aria-expanded="true"
+                    aria-controls="collapsemap"
+                  >
+                    <div class="list-name">
+                      <i class="ri-map-pin-line side-icons-bg"></i>
+                      <span>Maps</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button>
+                </h2>
+                <div
+                  id="collapsemap"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Google Maps</li>
+                      <li>Vector Maps</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsemulti"
+                    aria-expanded="true"
+                    aria-controls="collapsemulti"
+                  >
+                    <div class="list-name">
+                      <i class="ri-folder-add-line side-icons-bg"></i>
+                      <span>Multi Level</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button>
+                </h2>
+                <div
+                  id="collapsemulti"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Second Level</li>
+                      <li>Third Level</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Side Nav Start -->
+      <div class="side-nav mobile-side-nav hide" id="mob-nav">
+        <div class="side-nav-logo">
+          <img class="logo-sm" src="./images/logo-sm.png" alt="" />
+        </div>
+        <div class="side-nav-list">
+          <div class="side-nav-list-1">
+            <div class="accordion" id="accordionExample">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <i class="ri-home-2-line side-icons-sm"></i>
+                  <!-- <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseOne"
+                    aria-expanded="true"
+                    aria-controls="collapseOne"
+                  >
+                    <div class="list-name">
+                      
+                      <i class="ri-home-2-line side-icons-bg"></i>
+                    </div>
+                    <span class="badge text-bg-success">5</span>
+                  </button>  -->
+                </h2>
+                <!-- <div
+                  id="collapseOne"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Analytics</li>
+                      <li>Ecommerce</li>
+                      <li>Projects</li>
+                      <li>CRM</li>
+                      <li>E-Wallet</li>
+                    </ul>
+                  </div>
+                </div> -->
+              </div>
+
+              <!-- <h5 h5>APPS</h5> -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <i class="ri-calendar-line side-icons-sm"></i>
+                  <!-- <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseTwo"
+                    aria-expanded="true"
+                    aria-controls="collapseTwo"
+                  >
+                    <div class="list-name list-name2">
+                      <i class="ri-calendar-line side-icons-bg"></i> <span>Calender</span>
+                    </div>
+                  </button> -->
+                </h2>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <i class="ri-question-answer-line side-icons-sm"></i>
+                  <!-- <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseTwo"
+                    aria-expanded="true"
+                    aria-controls="collapseTwo"
+                  >
+                    <div class="list-name list-name2">
+                      <i class="ri-question-answer-line side-icons-bg"></i> <span>Chat</span>
+                    </div>
+                  </button> -->
+                </h2>
+              </div>
+              <!-- <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <i class="ri-speed-up-line side-icons-sm"></i>
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsecrm"
+                    aria-expanded="true"
+                    aria-controls="collapsecrm"
+                  >
+                    <div class="list-name">
+                      <i class="ri-speed-up-line side-icons-bg"></i> <span>CRM</span>
+                    </div>
+                    <span class="badge text-bg-danger">New</span>
+                  </button>
+                </h2>
+                <div
+                  id="collapsecrm"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Projects</li>
+                      <li>Order List</li>
+                      <li>Clients</li>
+                      <li>Management</li>
+                    </ul>
+                  </div>
+                </div>
+              </div> -->
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <i class="ri-store-2-line side-icons-sm"></i>
+                  <!-- <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseeco"
+                    aria-expanded="true"
+                    aria-controls="collapseeco"
+                  >
+                    <div class="list-name">
+                      <i class="ri-store-2-line side-icons-bg"></i> <span>Ecommerce</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button> -->
+                </h2>
+                <!-- <div
+                  id="collapseeco"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Products</li>
+                      <li>Products Details</li>
+                      <li>Orders</li>
+                      <li>Order Details</li>
+                      <li>Customers</li>
+                      <li>Shopping Cart</li>
+                      <li>Checkout</li>
+                      <li>Sellers</li>
+                    </ul>
+                  </div>
+                </div> -->
+              </div>
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <i class="ri-mail-line side-icons-sm"></i>
+                  <!-- <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsemail"
+                    aria-expanded="true"
+                    aria-controls="collapsemail"
+                  >
+                    <div class="list-name">
+                      <i class="ri-mail-line side-icons-bg"></i> <span>Email</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button> -->
+                </h2>
+                <!-- <div
+                  id="collapsemail"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Inbox</li>
+                      <li>Read Email</li>
+                    </ul>
+                  </div>
+                </div> -->
+              </div>
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <i class="ri-briefcase-4-line side-icons-sm"></i>
+                  <!-- <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsepro"
+                    aria-expanded="true"
+                    aria-controls="collapsepro"
+                  >
+                    <div class="list-name">
+                      <i class="ri-briefcase-4-line side-icons-bg"></i> <span>Projects</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button> -->
+                </h2>
+                <!-- <div
+                  id="collapsepro"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>List</li>
+                      <li>Details</li>
+                      <li
+                        class="d-flex align-items-center justify-content-between"
+                      >
+                        Gantt <span class="badge text-bg-light mx-4">New</span>
+                      </li>
+                      <li>Create Project</li>
+                    </ul>
+                  </div>
+                </div> -->
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <i class="ri-rss-line side-icons-sm"></i>
+                  <!-- <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapse"
+                    aria-expanded="true"
+                    aria-controls="collapse"
+                  >
+                    <div class="list-name">
+                      <i class="ri-rss-line side-icons-bg"></i> <span>Social Feed</span>
+                    </div>
+                  </button> -->
+                </h2>
+              </div>
+              <!-- <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <i class="ri-clipboard-line side-icons-sm"></i>
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsetask"
+                    aria-expanded="true"
+                    aria-controls="collapsetask"
+                  >
+                    <div class="list-name">
+                      <i class="ri-clipboard-line side-icons-bg"></i> <span>Tasks</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button>
+                </h2>
+                <div
+                  id="collapsetask"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>List</li>
+                      <li>Details</li>
+                      <li>Kanban Board</li>
+                    </ul>
+                  </div>
+                </div>
+              </div> -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <i class="ri-folder-add-line side-icons-sm"></i>
+                  <!-- <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsefile"
+                    aria-expanded="true"
+                    aria-controls="collapsefile"
+                  >
+                    <div class="list-name">
+                      <i class="ri-folder-add-line side-icons-bg"></i> <span>Flie Manager</span>
+                    </div>
+                  </button> -->
+                </h2>
+                <!-- <div
+                  id="collapsefile"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Analytics</li>
+                      <li>Ecommerce</li>
+                      <li>Projects</li>
+                      <li>CRM</li>
+                      <li>E-Wallet</li>
+                    </ul>
+                  </div>
+                </div> -->
+              </div>
+              <!-- <h5>CUSTOM</h5> -->
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <i class="ri-pages-line side-icons-sm"></i>
+                  <!-- <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsepage"
+                    aria-expanded="true"
+                    aria-controls="collapsepage"
+                  >
+                    <div class="list-name">
+                      <i class="ri-pages-line side-icons-bg"></i> <span>Pages</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button> -->
+                </h2>
+                <!-- <div
+                  id="collapsepage"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Profile</li>
+                      <li>Profile 2</li>
+                      <li>Invoice</li>
+                      <li>FAQ</li>
+                      <li>Pricing</li>
+                      <li>Maintenance</li>
+                      <li>Authentication</li>
+                      <li>Error</li>
+                      <li>Starter Page</li>
+                      <li>With Preloader</li>
+                      <li>Timeline</li>
+                    </ul>
+                  </div>
+                </div> -->
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <i class="ri-global-line side-icons-sm"></i>
+                  <!-- <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseland"
+                    aria-expanded="true"
+                    aria-controls="collapseland"
+                  >
+                    <div class="list-name">
+                      <i class="ri-global-line side-icons-bg"></i> <span>Landing</span>
+                    </div>
+
+                    <span class="badge text-bg-secondary">New</span>
+                  </button> -->
+                </h2>
+              </div>
+              <!-- <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <i class="ri-layout-top-2-line side-icons-sm"></i>
+                  <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapselay"
+                    aria-expanded="true"
+                    aria-controls="collapselay"
+                  >
+                    <div class="list-name">
+                      <i class="ri-layout-top-2-line side-icons-bg"></i> <span>Layouts</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button>
+                </h2>
+                <div
+                  id="collapselay"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Horizontal</li>
+                      <li>Detached</li>
+                      <li>Full View</li>
+                      <li>Fullscreen View</li>
+                      <li>Hover Menu</li>
+                      <li>Compact</li>
+                      <li>Icon View</li>
+                    </ul>
+                  </div>
+                </div>
+              </div> -->
+              <!-- <h5>COMPONENTS</h5> -->
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <i class="ri-box-3-line side-icons-sm"></i>
+                  <!-- <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsebase"
+                    aria-expanded="true"
+                    aria-controls="collapsebase"
+                  >
+                    <div class="list-name">
+                      <i class="ri-box-3-line side-icons-bg"></i> <span>Base UI</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button> -->
+                </h2>
+                <!-- <div
+                  id="collapsebase"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Accordions & Collapse</li>
+                      <li>Alerts</li>
+                      <li>Avatars</li>
+                      <li>Badges</li>
+                      <li>Breadcrumb</li>
+                      <li>Buttons</li>
+                      <li>Cards</li>
+                      <li>Carousel</li>
+                      <li>Dropdowns</li>
+                      <li>Embed Video</li>
+                      <li>Grid</li>
+                      <li>List Group</li>
+                      <li>Modals</li>
+                      <li>Notification</li>
+                      <li>offcanvas</li>
+                      <li>Placeholders</li>
+                      <li>Pagination</li>
+                      <li>Popovers</li>
+                      <li>Progress</li>
+                      <li>Ribbons</li>
+                      <li>Spinners</li>
+                      <li>Tabs</li>
+                      <li>Tooltips</li>
+                      <li>Links</li>
+                      <li>Typography</li>
+                      <li>Utilities</li>
+                    </ul>
+                  </div>
+                </div> -->
+              </div>
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <i class="ri-clipboard-line side-icons-sm"></i>
+                  <!-- <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseextend"
+                    aria-expanded="true"
+                    aria-controls="collapseextend"
+                  >
+                    <div class="list-name">
+                      <i class="ri-clipboard-line side-icons-bg"></i> <span>Extended UI</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button> -->
+                </h2>
+                <!-- <div
+                  id="collapseextend"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Dragula</li>
+                      <li>Range Slider</li>
+                      <li>Ratings</li>
+                      <li>Scrollbar</li>
+                      <li>Scrollspy</li>
+                      <li>Treeview</li>
+                    </ul>
+                  </div>
+                </div> -->
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <i class="ri-stack-line side-icons-sm"></i>
+                  <!-- <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsewidge"
+                    aria-expanded="true"
+                    aria-controls="collapsewidge"
+                  >
+                    <div class="list-name">
+                      <i class="ri-stack-line side-icons-bg"></i> <span>Widgets</span>
+                    </div>
+                  </button> -->
+                </h2>
+              </div>
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <i class="ri-steering-2-line side-icons-sm"></i>
+                  <!-- <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseicon"
+                    aria-expanded="true"
+                    aria-controls="collapseicon"
+                  >
+                    <div class="list-name">
+                      <i class="ri-steering-2-line side-icons-bg"></i> <span>Icons</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button> -->
+                </h2>
+                <!-- <div
+                  id="collapseicon"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Remix Icons</li>
+                      <li>Material Design</li>
+                      <li>Unicons</li>
+                      <li>Lucide</li>
+                    </ul>
+                  </div>
+                </div> -->
+              </div>
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <i class="ri-bar-chart-2-line side-icons-sm"></i>
+                  <!-- <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsechart"
+                    aria-expanded="true"
+                    aria-controls="collapsechart"
+                  >
+                    <div class="list-name">
+                      <i class="ri-bar-chart-2-line side-icons-bg"></i> <span>Charts</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button> -->
+                </h2>
+                <!-- <div
+                  id="collapsechart"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Apex Charts</li>
+                      <li>ChartJS</li>
+                      <li>Sparklines</li>
+                      <li>Bitecharts</li>
+                    </ul>
+                  </div>
+                </div> -->
+              </div>
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <i class="ri-terminal-window-line side-icons-sm"></i>
+                  <!-- <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseform"
+                    aria-expanded="true"
+                    aria-controls="collapseform"
+                  >
+                    <div class="list-name">
+                      <i class="ri-terminal-window-line side-icons-bg"></i> <span>Forms</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button> -->
+                </h2>
+                <!-- <div
+                  id="collapseform"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Basic Elements</li>
+                      <li>Form Advanced</li>
+                      <li>Validation</li>
+                      <li>Wizard</li>
+                      <li>Flie uploads</li>
+                      <li>Editors</li>
+                    </ul>
+                  </div>
+                </div> -->
+              </div>
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <i class="ri-grid-line side-icons-sm"></i>
+                  <!-- <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsetable"
+                    aria-expanded="true"
+                    aria-controls="collapsetable"
+                  >
+                    <div class="list-name">
+                      <i class="ri-grid-line side-icons-bg"></i> <span>Tables</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button> -->
+                </h2>
+                <!-- <div
+                  id="collapsetable"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Basic Tables</li>
+                      <li>Data Tables</li>
+                    </ul>
+                  </div>
+                </div> -->
+              </div>
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <i class="ri-map-pin-line side-icons-sm"></i>
+                  <!-- <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsemap"
+                    aria-expanded="true"
+                    aria-controls="collapsemap"
+                  >
+                    <div class="list-name">
+                      <i class="ri-map-pin-line side-icons-bg"></i> <span>Maps</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button> -->
+                </h2>
+                <!-- <div
+                  id="collapsemap"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Google Maps</li>
+                      <li>Vector Maps</li>
+                    </ul>
+                  </div>
+                </div> -->
+              </div>
+              <div class="accordion-item hasright">
+                <h2 class="accordion-header">
+                  <i class="ri-folder-add-line side-icons-sm"></i>
+                  <!-- <button
+                    class="accordion-button side-nav-content"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsemulti"
+                    aria-expanded="true"
+                    aria-controls="collapsemulti"
+                  >
+                    <div class="list-name">
+                      <i class="ri-folder-add-line side-icons-bg"></i> <span>Multi Level</span>
+                    </div>
+                    <i class="ri-arrow-right-s-line"></i>
+                  </button> -->
+                </h2>
+                <!-- <div
+                  id="collapsemulti"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample"
+                >
+                  <div class="accordion-body">
+                    <ul class="further-list">
+                      <li>Second Level</li>
+                      <li>Third Level</li>
+                    </ul>
+                  </div>
+                </div> -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Mobile Side Nav End -->
+
+      <!-- Start Nav End -->
+
+      <!-- Main Start -->
+      <main class="main-box">
+        <div class="dashboard">
+          <div class="container-fluid">
+            <!-- Dashboard Top Start -->
+            <div class="row dashboard-top">
+              <div class="col-6 dashboard-left-side">
+                <h2>Dashboard</h2>
+              </div>
+              <div class="col-6 dashboard-right-side">
+                <form action="#">
+                  <input type="date" />
+                  <button class="calender">
+                    <i class="ri-calendar-line"></i>
+                  </button>
+                </form>
+                <button class="refresh">
+                  <i class="ri-repeat-2-line"></i>
+                </button>
+                <button class="filter">
+                  <i class="ri-filter-3-line"></i>
+                </button>
+              </div>
+            </div>
+            <!-- Dashboard Top End -->
+
+            <!-- Main Dashboard Start -->
+            <div class="row main-dashboard">
+              <div class="col-lg-6 col-xl-5">
+                <div class="row">
+                  <div class="col-sm-6">
+                    <div class="customers-column card-box-shadow">
+                      <div class="customers-column-heading">
+                        <div class="group-user">
+                          <i class="ri-group-fill"></i>
+                        </div>
+                        <h5>Customers</h5>
+                      </div>
+                      <div class="customers-count">
+                        <h3>36,254</h3>
+                      </div>
+                      <div class="customer-column-footer">
+                        <span class="green"
+                          ><i class="ri-arrow-up-fill"></i> 5.27%</span
+                        >
+                        <span>Since last month</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="customers-column card-box-shadow">
+                      <div class="customers-column-heading">
+                        <div class="group-user">
+                          <i class="ri-shopping-cart-line"></i>
+                        </div>
+                        <h5>Orders</h5>
+                      </div>
+                      <div class="customers-count">
+                        <h3>5,543</h3>
+                      </div>
+                      <div class="customer-column-footer">
+                        <span class="red"
+                          ><i class="ri-arrow-up-fill"></i> 1.08%</span
+                        >
+                        <span>Since last month</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-sm-6">
+                    <div class="customers-column card-box-shadow">
+                      <div class="customers-column-heading">
+                        <div class="group-user">
+                          <i class="ri-money-dollar-circle-line"></i>
+                        </div>
+                        <h5>Revenue</h5>
+                      </div>
+                      <div class="customers-count">
+                        <h3>$6,254</h3>
+                      </div>
+                      <div class="customer-column-footer">
+                        <span class="red"
+                          ><i class="ri-arrow-up-fill"></i> 7.00%</span
+                        >
+                        <span>Since last month</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="customers-column card-box-shadow">
+                      <div class="customers-column-heading">
+                        <div class="group-user">
+                          <i class="ri-line-chart-line"></i>
+                        </div>
+                        <h5>Growth</h5>
+                      </div>
+                      <div class="customers-count">
+                        <h3>+ 30.56%</h3>
+                      </div>
+                      <div class="customer-column-footer">
+                        <span class="green"
+                          ><i class="ri-arrow-up-fill"></i> 4.87%</span
+                        >
+                        <span>Since last month</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-7 col-lg-6">
+                <div class="projection-chart card-box-shadow">
+                  <div class="projection-header">
+                    <h4>PROJECTIONS VS ACTUALS</h4>
+                    <i class="ri-more-2-fill"></i>
+                  </div>
+                  <div class="projection-chart-box">
+                    <div class="chart-box">
+                      <div id="chart"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Main Dashboard End -->
+
+            <!-- Revenue Section Start -->
+            <div class="row">
+              <div class="col-lg-8">
+                <div class="revenue-body card-box-shadow">
+                  <div class="revenue-heading">
+                    <h4>REVENUE</h4>
+                    <i class="ri-more-2-fill"></i>
+                  </div>
+                  <div class="revenue-content">
+                    <div class="revenue-week-container">
+                      <div class="row">
+                        <div class="col-sm-6">
+                          <div class="revenue-week">
+                            <div class="revenue-week-box">
+                              <p>Current Week</p>
+                              <h2>
+                                <span
+                                  ><i
+                                    class="ri-checkbox-blank-circle-fill blank-circle1"
+                                  ></i
+                                ></span>
+                                $58,254
+                              </h2>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-sm-6">
+                          <div class="revenue-week">
+                            <div class="revenue-week-box">
+                              <p>Previous Week</p>
+                              <h2>
+                                <span
+                                  ><i
+                                    class="ri-checkbox-blank-circle-fill blank-circle1 blank-circle2"
+                                  ></i
+                                ></span>
+                                $69,524
+                              </h2>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="chart-overlay-box">
+                      <h5>Today's Earning: $2,562.30</h5>
+                      <p>
+                        Etiam ultricies nisi vel augue. Curabitur ullamcorper
+                        ultricies nisi. Nam eget dui. Etiam rhoncus...
+                      </p>
+                      <button class="view-statement">
+                        ViewStatements <i class="ri-arrow-right-line"></i>
+                      </button>
+                    </div>
+                    <div id="second-chart"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4">
+                <div class="revenue-location-container card-box-shadow">
+                  <div class="revenue-location-heading">
+                    <h4>REVENUE BY LOCATION</h4>
+                    <i class="ri-more-2-fill"></i>
+                  </div>
+                  <div class="revenure-location-body">
+                    <div class="map-box">
+                      <div id="map" style="width: 473px; height: 217px"></div>
+                    </div>
+                    <div class="location-bars">
+                      <h5>New York</h5>
+                      <div class="new-york-bar-container">
+                        <span class="progress-bar-value">72K</span>
+                        <div
+                          class="progress progress-sm"
+                          role="progressbar"
+                          aria-valuenow="72"
+                          aria-valuemin="0"
+                          aria-valuemax="100"
+                        >
+                          <div class="progress-bar new-york-bar"></div>
+                        </div>
+                      </div>
+                      <h5>San Francisco</h5>
+                      <div class="new-york-bar-container">
+                        <span class="progress-bar-value">39K</span>
+                        <div
+                          class="progress progress-sm"
+                          role="progressbar"
+                          aria-valuenow="72"
+                          aria-valuemin="0"
+                          aria-valuemax="100"
+                        >
+                          <div class="progress-bar san-york-bar"></div>
+                        </div>
+                      </div>
+                      <h5>Sydney</h5>
+                      <div class="new-york-bar-container">
+                        <span class="progress-bar-value">25K</span>
+                        <div
+                          class="progress progress-sm"
+                          role="progressbar"
+                          aria-valuenow="72"
+                          aria-valuemin="0"
+                          aria-valuemax="100"
+                        >
+                          <div class="progress-bar syd-york-bar"></div>
+                        </div>
+                      </div>
+                      <h5>Singapore</h5>
+                      <div
+                        class="new-york-bar-container singapore-bar-container"
+                      >
+                        <span class="progress-bar-value">61K</span>
+                        <div
+                          class="progress progress-sm"
+                          role="progressbar"
+                          aria-valuenow="72"
+                          aria-valuemin="0"
+                          aria-valuemax="100"
+                        >
+                          <div class="progress-bar sin-york-bar"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Revenue Section End -->
+
+            <!-- Top Selling Section Start -->
+            <div class="row">
+              <div class="col-xl-6 col-lg-12 order-lg-2 order-xl-1">
+                <div class="top-selling-products-body card-box-shadow">
+                  <div class="top-selling-products">
+                    <div class="top-selling-heading">
+                      <h4>TOP SELLING PRODUCTS</h4>
+                      <button>Export <i class="ri-download-fill"></i></button>
+                    </div>
+                    <div class="top-selling-content">
+                      <div class="table-responsive">
+                        <table
+                          class="table table-hover table-centered table-nowrap mb-0"
+                        >
+                          <tbody>
+                            <tr>
+                              <td>
+                                <h5>ASOS Ridley High Waist</h5>
+                                <span>07 April 2018</span>
+                              </td>
+                              <td>
+                                <h5>$79.49</h5>
+                                <span>Price</span>
+                              </td>
+                              <td>
+                                <h5>82</h5>
+                                <span>Quantity</span>
+                              </td>
+                              <td>
+                                <h5>$6,518.8</h5>
+                                <span>Amount</span>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <h5>Marco Lightweight Shirt</h5>
+                                <span>25 March 2018</span>
+                              </td>
+                              <td>
+                                <h5>$128.50</h5>
+                                <span>Price</span>
+                              </td>
+                              <td>
+                                <h5>37</h5>
+                                <span>Quantity</span>
+                              </td>
+                              <td>
+                                <h5>$4,754.50</h5>
+                                <span>Amount</span>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <h5>Half Sleeve Shirt</h5>
+                                <span>17 March 2018</span>
+                              </td>
+                              <td>
+                                <h5>$39.99</h5>
+                                <span>Price</span>
+                              </td>
+                              <td>
+                                <h5>64</h5>
+                                <span>Quantity</span>
+                              </td>
+                              <td>
+                                <h5>$2,559.36</h5>
+                                <span>Amount</span>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <h5>Lightweight Jacket</h5>
+                                <span>12 March 2018</span>
+                              </td>
+                              <td>
+                                <h5>$20.00</h5>
+                                <span>Price</span>
+                              </td>
+                              <td>
+                                <h5>184</h5>
+                                <span>Quantity</span>
+                              </td>
+                              <td>
+                                <h5>$3,680.00</h5>
+                                <span>Amount</span>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                <h5>Marcos Shoes</h5>
+                                <span>05 March 2018</span>
+                              </td>
+                              <td>
+                                <h5>$28.49</h5>
+                                <span>Price</span>
+                              </td>
+                              <td>
+                                <h5>69</h5>
+                                <span>Quantity</span>
+                              </td>
+                              <td>
+                                <h5>$1,965.81</h5>
+                                <span>Amount</span>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-3 col-lg-6 order-lg-1">
+                <div class="total-sales card-box-shadow">
+                  <div class="total-sales-heading">
+                    <h4>TOTAL SALES</h4>
+                    <i class="ri-more-2-fill"></i>
+                  </div>
+                  <div class="total-sales-body">
+                    <div id="circle-chart"></div>
+                    <div class="circle-chart-data">
+                      <p>
+                        <i class="ri-square-fill direct-square"></i>
+                        Direct
+                        <span>$300.56</span>
+                      </p>
+                      <p>
+                        <i class="ri-square-fill affilliate-square"></i>
+                        Affilliate
+                        <span>$135.18</span>
+                      </p>
+                      <p>
+                        <i class="ri-square-fill sponsored-square"></i>
+                        Sponsored
+                        <span>$48.96</span>
+                      </p>
+                      <p>
+                        <i class="ri-square-fill email-square"></i>
+                        E-mail
+                        <span>$154.02</span>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-3 col-lg-6 order-lg-1">
+                <div class="recent-activity card-box-shadow">
+                  <div class="recent-activity-heading">
+                    <h4>RECENT ACTIVITY</h4>
+                    <i class="ri-more-2-fill"></i>
+                  </div>
+                  <div class="recent-activity-body">
+                    <div class="timeline-item">
+                      <i class="ri-upload-line"></i>
+                      <div class="timeline-info">
+                        <a href="#"> You sold an item</a>
+                        <small
+                          >Paul Burgess just purchased "Hyper - Admin
+                          Dashboard"!</small
+                        >
+                        <p>5 minutes ago</p>
+                      </div>
+                    </div>
+                    <div class="timeline-item product-item">
+                      <i class="ri-plane-line"></i>
+                      <div class="timeline-info">
+                        <a href="#"> Product on the Bootstrap Market</a>
+                        <small>Dave Gamache added <b>Admin Dashboard</b></small>
+                        <p>30 minutes ago</p>
+                      </div>
+                    </div>
+                    <div class="timeline-item">
+                      <i class="ri-mic-fill"></i>
+                      <div class="timeline-info">
+                        <a href="#"> Robert Delaney</a>
+                        <small>Send you message <b>"Are you there?"</b></small>
+                        <p>2 hours ago</p>
+                      </div>
+                    </div>
+                    <div class="timeline-item product-item">
+                      <i class="ri-upload-line"></i>
+                      <div class="timeline-info">
+                        <a href="#">Audrey Tobey</a>
+                        <small>Uploaded a photo <b>"Error.jpg"</b></small>
+                        <p>14 hours ago</p>
+                      </div>
+                    </div>
+                    <div class="timeline-item">
+                      <i class="ri-upload-line"></i>
+                      <div class="timeline-info">
+                        <a href="#"> You sold an item</a>
+                        <small
+                          >Paul Burgess just purchased "Hyper - Admin
+                          Dashboard"!</small
+                        >
+                        <p>16 hours ago</p>
+                      </div>
+                    </div>
+                    <div class="timeline-item product-item">
+                      <i class="ri-plane-line"></i>
+                      <div class="timeline-info">
+                        <a href="#"> Product on the Bootstrap Market</a>
+                        <small>Dave Gamache added <b>Admin Dashboard</b></small>
+                        <p>22 hours ago</p>
+                      </div>
+                    </div>
+                    <div class="timeline-item">
+                      <i class="ri-mic-fill"></i>
+                      <div class="timeline-info robert-info">
+                        <a href="#"> Robert Delaney</a>
+                        <small>Send you message <b>"Are you there?"</b></small>
+                        <p>2 days ago</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Top Selling Section End -->
+          </div>
+        </div>
+      </main>
+      <!-- Main End -->
+
+      <!-- Footer start -->
+      <footer>
+        <div class="container-fluid">
+          <div class="row">
+            <div class="col-md-6">2025 &copy; Hyper - Coderthemes.com</div>
+            <div class="col-md-6">
+              <div class="footer-links">
+                <a href="#">About</a>
+                <a href="#">Support</a>
+                <a href="#">Contact Us</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+      <!-- Footer End -->
+
+      <!-- Script Files -->
+      <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+        crossorigin="anonymous"
+      ></script>
+      <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+      <script src="https://cdn.jsdelivr.net/npm/jsvectormap"></script>
+      <script src="https://cdn.jsdelivr.net/npm/jsvectormap/dist/maps/world.js"></script>
+      <script src="script.js"></script>
+    </div>
+  </body>
+</html>
